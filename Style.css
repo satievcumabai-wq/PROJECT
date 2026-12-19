@@ -1,0 +1,74 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.info{
+ 
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.info-img{
+ 
+  width: 40%;
+  position: relative;
+  }
+.info-img portfolio{
+width: 100;
+}
+
+.info-description{
+  width: 53%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.info-description-btns button {
+  margin: 10px;
+  background-color: transparent;
+  border: 1px solid purple;
+  border-radius: 2px;
+  padding: 3px 5px;
+  color: purple;
+  }
+  .info-description-btns button:focus{
+    background-color: red;
+  }
+
+.info-img-icons {
+  background-color: white;
+  border-radius: 5px;
+  position: absolute;
+  bottom: -10px;
+  right: 200px;
+  width: 150px;
+  display: flex;
+  justify-content: space-around;
+  padding: 5px;
+}
+.info-img-icons:hover{
+  background-color: orange;
+}
+.info-img-icons img {
+  width: 20%;
+}
+h3{
+  text-align: center;
+  color: red;
+}.a:active{
+  color: red;
+}
+.List li:nth-child(2n){
+  color: red;
+}
+.List li:nth-child(2n+1){
+  color:blue;
+}
+.List li:nth-child(4n){
+  background-color: aquamarine;
+}
+.info-description p:not(.short){
+color: green;
+}
